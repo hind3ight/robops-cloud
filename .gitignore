@@ -1,0 +1,26 @@
+# Go 构建产物
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/bin/
+/dist/
+*.test
+*.out
+coverage.txt
+
+# 本地数据与密钥（绝不入库）
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+data/
+*.log
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

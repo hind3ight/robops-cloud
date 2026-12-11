@@ -1,0 +1,7 @@
+# 脚本必须保持 LF，否则 Git Bash / Linux 上会因 \r 执行失败
+*.sh text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# 其余文本交给 git 自动判断
+* text=auto
