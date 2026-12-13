@@ -32,7 +32,7 @@ git clone https://github.com/hind3ight/robops-cloud.git
 cd robops-cloud
 
 # 2. 一键启动全部依赖（EMQX / PostgreSQL / Redis / VictoriaMetrics / MinIO）
-docker compose up -d
+docker compose -f deploy/docker-compose.yml up -d
 
 # 3. 启动 50 台虚拟机器人 + 后端 + 大屏
 bash scripts/demo.sh
