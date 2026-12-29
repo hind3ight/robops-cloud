@@ -1,4 +1,4 @@
-# RoboOps Cloud
+# <img src="assets/icon.svg" width="36" height="36" align="center" alt=""> RoboOps Cloud
 
 [![CI](https://github.com/hind3ight/robops-cloud/actions/workflows/ci.yml/badge.svg)](https://github.com/hind3ight/robops-cloud/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
